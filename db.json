@@ -1,0 +1,37 @@
+{
+  "blogs": [
+    {
+      "id": 1,
+      "title": "Mastering React State and REST APIs with Axios",
+      "author": "Abhik Sen",
+      "category": "React & Frontend",
+      "imageUrl": "https://images.unsplash.com/photo-1633356122544-f134324a6cee?auto=format&fit=crop&w=1000&q=80",
+      "videoUrl": "https://www.youtube.com/watch?v=dGcsHMXbSOA",
+      "content": "Building modern React single-page applications becomes clean and predictable when you separate API communication from UI presentation. Using Axios with a centralized service module lets you configure base URLs, headers, and error handling in one place.\n\nWhen working with CRUD workflows, always keep three UI states in sync: a loading indicator while requests are in flight, an actionable error message if the server fails or is unreachable, and an empty state when no records match.\n\nControlled form components also allow instant validation, such as enforcing a 1000-word limit before sending a POST or PUT request to your REST API.",
+      "createdAt": "2026-12-10T09:30:00.000Z",
+      "updatedAt": "2026-12-10T09:30:00.000Z"
+    },
+    {
+      "id": 2,
+      "title": "Designing Clean CRUD Workflows with JSON Server",
+      "author": "Priya Nair",
+      "category": "Backend & APIs",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1000&q=80",
+      "videoUrl": "",
+      "content": "JSON Server turns a simple db.json file into a full REST API in seconds. Every resource inside your JSON object gets GET, POST, PUT, PATCH, and DELETE endpoints automatically.\n\nThis makes it ideal for prototyping frontend applications, testing optimistic or pessimistic UI updates, and verifying error-handling banners before connecting a production database.\n\nTo keep your mock database tidy, store ISO timestamps for createdAt and updatedAt fields, and validate form inputs on the client prior to dispatching requests.",
+      "createdAt": "2026-12-11T14:15:00.000Z",
+      "updatedAt": "2026-12-11T14:15:00.000Z"
+    },
+    {
+      "id": 3,
+      "title": "Rich Media Storytelling: Combining Text, Images, and Video",
+      "author": "Rohan Verma",
+      "category": "Design & Content",
+      "imageUrl": "https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=1000&q=80",
+      "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+      "content": "Great technical blogs balance concise written explanations with visual examples. A clear cover image introduces context at a glance, while short embedded video walkthroughs demonstrate interactive behavior far better than static screenshots alone.\n\nKeeping written sections focused under 1000 words ensures readers can scan key takeaways quickly without losing momentum.",
+      "createdAt": "2026-12-12T17:45:00.000Z",
+      "updatedAt": "2026-12-12T17:45:00.000Z"
+    }
+  ]
+}
